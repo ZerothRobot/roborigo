@@ -1,4 +1,4 @@
-# ZerothRobot:RoboRigo
+# ZerothRobot:Roborigo
 
 [English](README.md) | **简体中文**
 
@@ -17,13 +17,13 @@
 [![3D Printable](https://img.shields.io/badge/hardware-3D%20printable-blueviolet.svg)](https://github.com/ZerothRobot/roborigo-hardware)
 
 <div align="center">
-  <img src="docs/assets/roborigo-real-photo.jpg" alt="RoboRigo 实拍照片" width="49%">
-  <img src="docs/assets/roborigo-solidworks-front.jpg" alt="RoboRigo SolidWorks 正视图" width="49%">
+  <img src="docs/assets/roborigo-real-photo.jpg" alt="Roborigo 实拍照片" width="49%">
+  <img src="docs/assets/roborigo-solidworks-front.jpg" alt="Roborigo SolidWorks 正视图" width="49%">
 </div>
 
 ## 关于本项目
 
-RoboRigo 是一台 3D 打印、全开源的人形机器人。整机 **21 个自由度**，采用模块化关节模组，
+Roborigo 是一台 3D 打印、全开源的人形机器人。整机 **21 个自由度**，采用模块化关节模组，
 目标是让开发者与极客用尽可能低的门槛上手真实的人形机器人研究：
 
 - **可打印** — 结构件 3D 打印，普通 FDM 设备即可完成
@@ -36,7 +36,7 @@ RoboRigo 是一台 3D 打印、全开源的人形机器人。整机 **21 个自�
 
 ## 演示
 
-![RoboRigo PartyMimic 正面步行演示](docs/assets/roborigo-supermimic-walk.gif)
+![Roborigo PartyMimic 正面步行演示](docs/assets/roborigo-supermimic-walk.gif)
 
 步行动作，灰色实体为策略输出，蓝色虚影为参考动作。
 
@@ -44,16 +44,16 @@ RoboRigo 是一台 3D 打印、全开源的人形机器人。整机 **21 个自�
 
 <table>
   <tr>
-    <td align="center"><img src="docs/assets/roborigo-dance-best-mates.gif" alt="RoboRigo Best Mates 舞蹈" width="100%"><br>Best Mates</td>
-    <td align="center"><img src="docs/assets/roborigo-dance-chicken-dance.gif" alt="RoboRigo Chicken Dance 舞蹈" width="100%"><br>Chicken Dance</td>
+    <td align="center"><img src="docs/assets/roborigo-dance-best-mates.gif" alt="Roborigo Best Mates 舞蹈" width="100%"><br>Best Mates</td>
+    <td align="center"><img src="docs/assets/roborigo-dance-chicken-dance.gif" alt="Roborigo Chicken Dance 舞蹈" width="100%"><br>Chicken Dance</td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/assets/roborigo-dance-robot-dance.gif" alt="RoboRigo Robot Dance 舞蹈" width="100%"><br>Robot Dance</td>
-    <td align="center"><img src="docs/assets/roborigo-dance-macarena.gif" alt="RoboRigo Macarena 舞蹈" width="100%"><br>Macarena</td>
+    <td align="center"><img src="docs/assets/roborigo-dance-robot-dance.gif" alt="Roborigo Robot Dance 舞蹈" width="100%"><br>Robot Dance</td>
+    <td align="center"><img src="docs/assets/roborigo-dance-macarena.gif" alt="Roborigo Macarena 舞蹈" width="100%"><br>Macarena</td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/assets/roborigo-dance-ymca.gif" alt="RoboRigo YMCA 舞蹈" width="100%"><br>YMCA</td>
-    <td align="center"><img src="docs/assets/roborigo-dance-salsa.gif" alt="RoboRigo Salsa 舞蹈" width="100%"><br>Salsa</td>
+    <td align="center"><img src="docs/assets/roborigo-dance-ymca.gif" alt="Roborigo YMCA 舞蹈" width="100%"><br>YMCA</td>
+    <td align="center"><img src="docs/assets/roborigo-dance-salsa.gif" alt="Roborigo Salsa 舞蹈" width="100%"><br>Salsa</td>
   </tr>
 </table>
 
@@ -61,7 +61,7 @@ RoboRigo 是一台 3D 打印、全开源的人形机器人。整机 **21 个自�
 
 ## 组件导览
 
-RoboRigo 由若干独立仓库组成。本仓库（[roborigo](https://github.com/ZerothRobot/roborigo)）是**聚合入口**——内容为文档与仓库索引，
+Roborigo 由若干独立仓库组成。本仓库（[roborigo](https://github.com/ZerothRobot/roborigo)）是**聚合入口**——内容为文档与仓库索引，
 实现代码位于各子仓库。**本仓库不提供统一命令入口**，各子仓库的命令在各自目录内执行。
 
 | 仓库 | 职责 | 依赖 / 入口 |
@@ -74,8 +74,8 @@ RoboRigo 由若干独立仓库组成。本仓库（[roborigo](https://github.com
 | **[roborigo-hardware](https://github.com/ZerothRobot/roborigo-hardware)** | 机械结构 / 电气 / PCB / BOM | — |
 | **[roborigo-appearance](https://github.com/ZerothRobot/roborigo-appearance)** | 外壳与 DIY 辅助工具 | hardware |
 | **[roborigo-navigation](https://github.com/ZerothRobot/roborigo-navigation)** | 导航与定位等扩展示例 | description |
-| **[roborigo-PartyMimic](https://github.com/ZerothRobot/roborigo-PartyMimic)** | PartyMimic 动作跟踪训练、评估与 RoboRigo 基线 | description, retarget |
-| **[roborigo-supermimic](https://github.com/ZerothRobot/roborigo-supermimic)** | SuperMimic 复现与 RoboRigo 迁移实验 | description, retarget |
+| **[roborigo-PartyMimic](https://github.com/ZerothRobot/roborigo-PartyMimic)** | PartyMimic 动作跟踪训练、评估与 Roborigo 基线 | description, retarget |
+| **[roborigo-supermimic](https://github.com/ZerothRobot/roborigo-supermimic)** | SuperMimic 复现与 Roborigo 迁移实验 | description, retarget |
 | **[roborigo-xmimic](https://github.com/ZerothRobot/roborigo-xmimic)** | XMimic 全身动作跟踪研究与复现 | — |
 | **[roborigo-web](https://github.com/ZerothRobot/roborigo-web)** | 官网、文档与浏览器仿真，[在线仿真](https://huggingface.co/spaces/ZerothRobot/ZerothRobot-simulator) | description |
 | **[roborigo-pipeline](https://github.com/ZerothRobot/roborigo-pipeline)** | 开发流水线 / 打包 / 分发 | 全部 |
@@ -128,10 +128,10 @@ conda activate roborigo_mjlab
 cd roborigo-rl-mjlab
 
 # 训练速度跟踪策略
-python scripts/train.py RoboRigo-Flat
+python scripts/train.py Roborigo-Flat
 
 # 回放（--agent zero 只看参考动作）
-python scripts/play.py RoboRigo-Flat --agent zero
+python scripts/play.py Roborigo-Flat --agent zero
 ```
 
 > 具体命令以各子仓库 README 为准；本仓库不提供 `make` / `uv run` 之类的统一入口。
@@ -149,7 +149,7 @@ python scripts/play.py RoboRigo-Flat --agent zero
 
 ## 贡献
 
-RoboRigo 由社区共同建设。贡献前请先阅读：
+Roborigo 由社区共同建设。贡献前请先阅读：
 
 - [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) — 第三方组件与许可证
 

@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-RoboRigo 使用了若干第三方组件。本文件列出这些组件的来源、许可证与版权声明。
+Roborigo 使用了若干第三方组件。本文件列出这些组件的来源、许可证与版权声明。
 
 **任何引入或移除第三方组件的改动，都必须同步更新本文件。**
 
@@ -77,7 +77,7 @@ RoboRigo 使用了若干第三方组件。本文件列出这些组件的来源�
 - **本地修改清单**：见 [`../roborigo-retarget/THIRD_PARTY_NOTICES.md`](../roborigo-retarget/THIRD_PARTY_NOTICES.md)
 
 > 因此 `roborigo-retarget` 的代码**不构成可整体再分发的 Apache-2.0 作品**：
-> 其中 RoboRigo 自行编写的部分按 Apache-2.0，迁移部分仍受上游「保留所有权利」约束。
+> 其中 Roborigo 自行编写的部分按 Apache-2.0，迁移部分仍受上游「保留所有权利」约束。
 
 ### BeyondMimic（whole_body_tracking，迁移进 `roborigo-rl-isaaclab`）
 

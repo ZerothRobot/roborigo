@@ -1,4 +1,4 @@
-# ZerothRobot:RoboRigo
+# ZerothRobot:Roborigo
 
 [**English**](README.md) | [Chinese](README.zh-CN.md)
 
@@ -17,13 +17,13 @@
 [![3D Printable](https://img.shields.io/badge/hardware-3D%20printable-blueviolet.svg)](https://github.com/ZerothRobot/roborigo-hardware)
 
 <div align="center">
-  <img src="docs/assets/roborigo-real-photo.jpg" alt="RoboRigo real-world photo" width="49%">
-  <img src="docs/assets/roborigo-solidworks-front.jpg" alt="RoboRigo SolidWorks front view" width="49%">
+  <img src="docs/assets/roborigo-real-photo.jpg" alt="Roborigo real-world photo" width="49%">
+  <img src="docs/assets/roborigo-solidworks-front.jpg" alt="Roborigo SolidWorks front view" width="49%">
 </div>
 
 ## About
 
-RoboRigo is a fully open-source, 3D-printed humanoid robot with **21 degrees of freedom** and modular actuators. It aims to make hands-on humanoid robotics research more accessible to developers and makers:
+Roborigo is a fully open-source, 3D-printed humanoid robot with **21 degrees of freedom** and modular actuators. It aims to make hands-on humanoid robotics research more accessible to developers and makers:
 
 - **Printable** — Structural components can be made with a standard FDM 3D printer.
 - **Replicable** — The complete bill of materials, assembly guide, and calibration procedure are open source.
@@ -35,7 +35,7 @@ RoboRigo is a fully open-source, 3D-printed humanoid robot with **21 degrees of 
 
 ## Demos
 
-![RoboRigo PartyMimic frontal walking demo](docs/assets/roborigo-supermimic-walk.gif)
+![Roborigo PartyMimic frontal walking demo](docs/assets/roborigo-supermimic-walk.gif)
 
 Walking motion. The solid gray robot shows the policy output, and the blue translucent figure shows the reference motion.
 
@@ -43,16 +43,16 @@ Walking motion. The solid gray robot shows the policy output, and the blue trans
 
 <table>
   <tr>
-    <td align="center"><img src="docs/assets/roborigo-dance-best-mates.gif" alt="RoboRigo Best Mates dance" width="100%"><br>Best Mates</td>
-    <td align="center"><img src="docs/assets/roborigo-dance-chicken-dance.gif" alt="RoboRigo Chicken Dance" width="100%"><br>Chicken Dance</td>
+    <td align="center"><img src="docs/assets/roborigo-dance-best-mates.gif" alt="Roborigo Best Mates dance" width="100%"><br>Best Mates</td>
+    <td align="center"><img src="docs/assets/roborigo-dance-chicken-dance.gif" alt="Roborigo Chicken Dance" width="100%"><br>Chicken Dance</td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/assets/roborigo-dance-robot-dance.gif" alt="RoboRigo Robot Dance" width="100%"><br>Robot Dance</td>
-    <td align="center"><img src="docs/assets/roborigo-dance-macarena.gif" alt="RoboRigo Macarena dance" width="100%"><br>Macarena</td>
+    <td align="center"><img src="docs/assets/roborigo-dance-robot-dance.gif" alt="Roborigo Robot Dance" width="100%"><br>Robot Dance</td>
+    <td align="center"><img src="docs/assets/roborigo-dance-macarena.gif" alt="Roborigo Macarena dance" width="100%"><br>Macarena</td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/assets/roborigo-dance-ymca.gif" alt="RoboRigo YMCA dance" width="100%"><br>YMCA</td>
-    <td align="center"><img src="docs/assets/roborigo-dance-salsa.gif" alt="RoboRigo Salsa dance" width="100%"><br>Salsa</td>
+    <td align="center"><img src="docs/assets/roborigo-dance-ymca.gif" alt="Roborigo YMCA dance" width="100%"><br>YMCA</td>
+    <td align="center"><img src="docs/assets/roborigo-dance-salsa.gif" alt="Roborigo Salsa dance" width="100%"><br>Salsa</td>
   </tr>
 </table>
 
@@ -60,7 +60,7 @@ Walking motion. The solid gray robot shows the policy output, and the blue trans
 
 ## Repositories
 
-RoboRigo consists of several independent repositories. This repository ([roborigo](https://github.com/ZerothRobot/roborigo)) is the documentation and repository index. Implementation lives in the component repositories. **There is no unified command entry point here.** Run commands from the relevant component repository.
+Roborigo consists of several independent repositories. This repository ([roborigo](https://github.com/ZerothRobot/roborigo)) is the documentation and repository index. Implementation lives in the component repositories. **There is no unified command entry point here.** Run commands from the relevant component repository.
 
 | Repository | Responsibility | Dependencies / entry points |
 |---|---|---|
@@ -72,8 +72,8 @@ RoboRigo consists of several independent repositories. This repository ([roborig
 | **[roborigo-hardware](https://github.com/ZerothRobot/roborigo-hardware)** | Mechanical design / electronics / PCB / bill of materials | — |
 | **[roborigo-appearance](https://github.com/ZerothRobot/roborigo-appearance)** | Enclosures and DIY tools | hardware |
 | **[roborigo-navigation](https://github.com/ZerothRobot/roborigo-navigation)** | Navigation and localization examples | description |
-| **[roborigo-PartyMimic](https://github.com/ZerothRobot/roborigo-PartyMimic)** | PartyMimic motion-tracking training, evaluation, and RoboRigo baseline | description, retarget |
-| **[roborigo-supermimic](https://github.com/ZerothRobot/roborigo-supermimic)** | SuperMimic reproduction and RoboRigo transfer experiments | description, retarget |
+| **[roborigo-PartyMimic](https://github.com/ZerothRobot/roborigo-PartyMimic)** | PartyMimic motion-tracking training, evaluation, and Roborigo baseline | description, retarget |
+| **[roborigo-supermimic](https://github.com/ZerothRobot/roborigo-supermimic)** | SuperMimic reproduction and Roborigo transfer experiments | description, retarget |
 | **[roborigo-xmimic](https://github.com/ZerothRobot/roborigo-xmimic)** | XMimic whole-body motion-tracking research and reproduction | — |
 | **[roborigo-web](https://github.com/ZerothRobot/roborigo-web)** | Website, documentation, and browser simulation; [online simulator](https://huggingface.co/spaces/ZerothRobot/ZerothRobot-simulator) | description |
 | **[roborigo-pipeline](https://github.com/ZerothRobot/roborigo-pipeline)** | Development pipeline / packaging / distribution | all |
@@ -126,10 +126,10 @@ conda activate roborigo_mjlab
 cd roborigo-rl-mjlab
 
 # Train a velocity-tracking policy
-python scripts/train.py RoboRigo-Flat
+python scripts/train.py Roborigo-Flat
 
 # Replay with the reference motion only
-python scripts/play.py RoboRigo-Flat --agent zero
+python scripts/play.py Roborigo-Flat --agent zero
 ```
 
 > Refer to each component repository's README for its commands. This repository does not provide a unified command such as `make` or `uv run`.
@@ -147,7 +147,7 @@ python scripts/play.py RoboRigo-Flat --agent zero
 
 ## Contributing
 
-RoboRigo is built by the community. Before contributing, please read:
+Roborigo is built by the community. Before contributing, please read:
 
 - [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) — third-party components and their licenses
 

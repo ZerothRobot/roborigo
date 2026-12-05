@@ -1,6 +1,6 @@
 # 命名规范
 
-本文件记录 RoboRigo 项目的仓库命名规范。
+本文件记录 Roborigo 项目的仓库命名规范。
 
 ---
 
@@ -11,9 +11,9 @@
 - **Python 包名**：全 snake_case → `roborigo_rl_mjlab`
 - **主域名**：`roborigo.bot`
 - 机器人资产文件名采用纯名称：`roborigo.urdf` / `roborigo.xml`，版本交给 git tag
-- 消费仓库中的 RoboRigo 副本同样使用 `roborigo.urdf` / `roborigo.xml`；
+- 消费仓库中的 Roborigo 副本同样使用 `roborigo.urdf` / `roborigo.xml`；
   USD 使用 `roborigo_body_trainable_fullbody*`，不再保留旧机器人前缀
-- 任务 ID 统一前缀 `RoboRigo-`：`RoboRigo-Flat` / `RoboRigo-Tracking`
+- 任务 ID 统一前缀 `Roborigo-`：`Roborigo-Flat` / `Roborigo-Tracking`
 - 分支统一 `main`
 
 ### 仓库清单

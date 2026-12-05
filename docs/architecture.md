@@ -1,6 +1,6 @@
 # 系统架构
 
-本文件描述 RoboRigo 的仓库划分、数据流，以及跨仓库协作的机制。
+本文件描述 Roborigo 的仓库划分、数据流，以及跨仓库协作的机制。
 
 ---
 
@@ -146,7 +146,7 @@ ln -sfn "$(python -c 'import roborigo_description as d; print(d.asset_root())')"
 
 ## 6. 与外部框架的边界
 
-RoboRigo **优先依赖**框架，而不是把框架代码复制进仓库：一旦复制进来，
+Roborigo **优先依赖**框架，而不是把框架代码复制进仓库：一旦复制进来，
 就永久承担了它的升级合并成本，上游框架的每个版本更新都会变成手工合并。
 
 | 框架 | 关系 |
@@ -157,4 +157,4 @@ RoboRigo **优先依赖**框架，而不是把框架代码复制进仓库：一�
 | RSL-RL | 依赖。例外：`roborigo-rl-mjlab/src/rsl_rl_amp/` 是 rsl_rl 2.3.1 的**内嵌副本**（AMP 需要隔离改动），升级时需手工合并 |
 | BeyondMimic（whole_body_tracking） | 例外：`roborigo-rl-isaaclab` 的动作跟踪任务派生自它，代码已内嵌 |
 
-RoboRigo 自己的代码只包含：任务定义、环境配置、机器人描述、部署栈。
+Roborigo 自己的代码只包含：任务定义、环境配置、机器人描述、部署栈。
