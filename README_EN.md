@@ -1,20 +1,29 @@
-# Roborigo
+<div align="center">
+  <h1>Roborigo</h1>
+  <p><a href="README.md">简体中文</a> ｜ <strong>English</strong></p>
+  <h3>Print it. Build it. Train it. Make it move. And share it.</h3>
+  <p><strong>Open-sourcing the birth of a humanoid robot.</strong></p>
+  <p>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-2563EB" alt="License"></a>
+    <img src="https://img.shields.io/badge/Version-v0.5-111827" alt="Version v0.5">
+    <img src="https://img.shields.io/badge/21-DoF-16A34A" alt="21 DoF">
+    <img src="https://img.shields.io/badge/FDM-Printable-CA8A04" alt="FDM Printable">
+    <img src="https://img.shields.io/badge/RDK-X5-EA580C" alt="RDK X5">
+  </p>
+  <p>
+    <strong>v0.5 · 2026-12-07</strong><br>
+    <sub>12 repositories · 8 public · 4 more scheduled to open in 2026<br>
+    Refer to the GitHub organization's public repository list and each repository's documentation for current availability and licensing</sub>
+  </p>
+  <img src="docs/assets/roborigo-real-photo.jpg" alt="Roborigo physical prototype and development setup" width="900">
+  <br><sub>The Roborigo physical prototype and development setup</sub>
+</div>
 
-[简体中文](README.md) | **English**
+---
 
-**Print it. Build it. Train it. Make it move. And share it.**
+<h2 align="center">We Are Not Building Just Another Open-Source Humanoid Robot</h2>
 
-> Version: v0.5  
-> Release date: 2026-12-07  
-> Open-source status: The project comprises 12 repositories, 8 of which are public as of the release date. The remaining 4 are scheduled to open in 2026. Refer to the GitHub organization's public repository list and each repository's documentation for current availability and licensing.
-
-![Roborigo physical prototype and development setup](docs/assets/roborigo-real-photo.jpg)
-
-*The Roborigo physical prototype and development setup.*
-
-## We Are Not Building Just Another Open-Source Humanoid Robot
-
-We are open-sourcing the **process of bringing a humanoid robot to life**, so that every replication, improvement, and discovery can be shared and carried forward.
+<p align="center">We are open-sourcing the <strong>process of bringing a humanoid robot to life</strong>,<br>so that every replication, improvement, and discovery can be shared and carried forward.</p>
 
 Roborigo is designed for robotics developers, students, and makers. It serves as a model for **engineering reproducibility and hardware co-creation** within the Yuandian developer ecosystem, and as an open-source hardware and R&D knowledge base expanded by its community.
 
@@ -46,23 +55,27 @@ Roborigo is based on a humanoid robot with 21 degrees of freedom (12 in the legs
 | Validation | Automated tests, golden offline regression, onboard checks, runtime logs, and real-world records | Tests, regressions, onboard checks, and real-world records are archived by category |
 | Sharing | Public repositories, rebuild manuals, calibration logs, failure records, and demo scripts | Replication cases and community contribution workflows continue to expand |
 
-![Range of motion and limits for all 21 joints, rendered in Blender](docs/assets/roborigo-blender-joints.gif)
+<p align="center">
+  <img src="docs/assets/roborigo-blender-joints.gif" alt="Range of motion and limits for all 21 joints" width="720"><br>
+  <sub>Blender animation labeling each motor ID, motion limit, and torque class to explain the robot's structure</sub>
+</p>
 
-*Blender animation labeling each motor ID, motion limit, and torque class to explain the robot's structure.*
+<h3 align="center">Real-Robot and Simulation Footage</h3>
 
-### Real-Robot and Simulation Footage
+<p align="center">
+  <img src="docs/assets/roborigo-supermimic-walk.gif" alt="Roborigo walking simulation comparing policy output with reference motion" width="800"><br>
+  <sub>Walking simulation: the solid gray robot shows the policy output, and the blue translucent figure shows the reference motion</sub>
+</p>
 
-![Roborigo walking simulation comparing policy output with reference motion](docs/assets/roborigo-supermimic-walk.gif)
+<p align="center">
+  <img src="docs/assets/roborigo-blender-walk.gif" alt="Roborigo walking and velocity-tracking visualization" width="720"><br>
+  <sub>Blender animation: commanded and tracked velocities in the simulation are shown in the lower-left corner</sub>
+</p>
 
-*Walking simulation: the solid gray robot shows the policy output, and the blue translucent figure shows the reference motion.*
-
-![Roborigo walking and velocity-tracking visualization rendered in Blender](docs/assets/roborigo-blender-walk.gif)
-
-*Blender animation: commanded and tracked velocities in the simulation are shown in the lower-left corner.*
-
-![DDC 2026 live demonstration featuring Roborigo interacting with RP0-vbot, Qiyuan Q1, and other robots](docs/assets/roborigo-demo-interaction.gif)
-
-*DDC 2026 live demonstration: Roborigo interacts with RP0-vbot, Qiyuan Q1, and other robots.*
+<p align="center">
+  <img src="docs/assets/roborigo-demo-interaction.gif" alt="DDC 2026 live demonstration featuring Roborigo interacting with other robots" width="360"><br>
+  <sub>DDC 2026 live demonstration: Roborigo interacts with RP0-vbot, Qiyuan Q1, and other robots</sub>
+</p>
 
 ## A Shared Description Connecting Models, Training, and the Real Robot
 
@@ -122,9 +135,10 @@ The current deployment environment is **RDK X5 V1.0, Ubuntu 22.04.5 LTS, aarch64
 
 Standing hold has been validated on the physical robot, with steady-state feedback age of approximately 10 ms. Live records from 2026-12-05 to 2026-12-06 show that **velocity-tracking walking has been achieved on the physical robot**: body tilt during walking was approximately 1–4°, with current draw of 2.6–3.4 A against an 8 A current limit. During one session, feedback from three motors in the right arm was interrupted. The issue was traced to a physical connection, which was reconnected; the interruption did not recur.
 
-![Roborigo on-robot debugging footage captured with a telephoto lens](docs/assets/roborigo-walk-debug.gif)
-
-*Roborigo on-robot debugging footage.*
+<p align="center">
+  <img src="docs/assets/roborigo-walk-debug.gif" alt="Roborigo on-robot debugging footage" width="360"><br>
+  <sub>Roborigo on-robot debugging footage</sub>
+</p>
 
 In addition to our own flat ONNX pipeline, the team adapted the G3 walking policy on site (Python + NumPy forward pass, `.npz` weights). To accommodate differences in observation definitions, elbow and shoulder axes, and action scaling, the current implementation controls 12 leg joints and the waist. Full-ID scanning, read-only observation, and staged startup were used to validate stepping and velocity-tracking walking.
 
@@ -157,9 +171,10 @@ These deployment documents are located in the `jax-deploy` branch of `roborigo-d
 
 ## How to Reproduce
 
-![Assembly from individual parts to a complete robot, rendered in Blender](docs/assets/roborigo-blender-build.gif)
-
-*Blender animation illustrating the assembly process from individual parts and modules to the complete robot.*
+<p align="center">
+  <img src="docs/assets/roborigo-blender-build.gif" alt="Assembly from individual parts to a complete robot" width="360"><br>
+  <sub>Blender animation illustrating the assembly process from individual parts and modules to the complete robot</sub>
+</p>
 
 ### 1. Get the Code
 
@@ -271,7 +286,7 @@ The on-site demonstration brings Roborigo together as an integrated system: one 
 
 Runtime configuration: The game uses procedurally generated art and runs in the Unity Editor's Play mode. Combat synchronization currently connects to Roborigo Gen 2, while turning synchronization for Gen 3 is under development. On-site network records show two full switch outages on 2026-12-06, each lasting approximately 2 minutes, during which camera and real-robot integration paused.
 
-## And Share It: Replication Is Not the Finish Line
+<h2 align="center">And Share It: Replication Is Not the Finish Line</h2>
 
 Sharing means more than publishing photos and videos. It also includes:
 
@@ -328,16 +343,18 @@ Refer to the component guide in the main repository's [`README.zh-CN.md`](https:
 | roborigo-appearance | Private; scheduled to open in 2026 | Enclosures and DIY assistance tools |
 | roborigo-navigation | Private; scheduled to open in 2026 | Navigation, localization, and other extension examples |
 
-## Online Experience
+<h2 align="center">Online Experience</h2>
 
-- Browser simulation: https://huggingface.co/spaces/ZerothRobot/ZerothRobot-simulator
+<p align="center"><strong><a href="https://huggingface.co/spaces/ZerothRobot/ZerothRobot-simulator">Launch the Browser Simulator · Hugging Face</a></strong></p>
 
-## License
+<h2 align="center">License</h2>
 
-The main project is licensed under [Apache License 2.0](LICENSE). Refer to the corresponding documentation for the licenses of individual repositories, third-party components, models, data, and media assets.
+<p align="center">The main project is licensed under <a href="LICENSE"><strong>Apache License 2.0</strong></a>.<br>Refer to the corresponding documentation for the licenses of individual repositories, third-party components, models, data, and media assets.</p>
 
 ---
 
-**Print it. Build it. Train it. Make it move. And share it.**
-
-Building a robot completes one stage. Sharing, replicating, and improving it allow it to grow. The Yuandian developer ecosystem aims to make every creation the starting point for the next.
+<div align="center">
+  <h3>Print it. Build it. Train it. Make it move. And share it.</h3>
+  <p><strong>Open-sourcing the birth of a humanoid robot.</strong></p>
+  <p>Building a robot completes one stage. Sharing, replicating, and improving it allow it to grow.<br><strong>The Yuandian developer ecosystem aims to make every creation the starting point for the next.</strong></p>
+</div>

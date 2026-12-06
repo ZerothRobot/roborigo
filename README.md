@@ -1,21 +1,29 @@
-# Roborigo
+<div align="center">
+  <h1>Roborigo</h1>
+  <p><strong>简体中文</strong> ｜ <a href="README_EN.md">English</a></p>
+  <h3>Print it. Build it. Train it. Make it move. And share it.</h3>
+  <p><strong>打印它，组装它，训练它，让它动起来，再把它分享出去。</strong></p>
+  <p>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-2563EB" alt="License"></a>
+    <img src="https://img.shields.io/badge/Version-v0.5-111827" alt="Version v0.5">
+    <img src="https://img.shields.io/badge/21-DoF-16A34A" alt="21 DoF">
+    <img src="https://img.shields.io/badge/FDM-Printable-CA8A04" alt="FDM Printable">
+    <img src="https://img.shields.io/badge/RDK-X5-EA580C" alt="RDK X5">
+  </p>
+  <p>
+    <strong>v0.5 · 2026-12-07</strong><br>
+    <sub>全项目 12 个仓库 · 已公开 8 个 · 其余 4 个计划于 2026 年内开放<br>
+    仓库状态与许可证以 GitHub 组织公开列表及各仓库说明为准</sub>
+  </p>
+  <img src="docs/assets/roborigo-real-photo.jpg" alt="Roborigo 真实样机与研发条件" width="900">
+  <br><sub>Roborigo 真实样机与研发条件</sub>
+</div>
 
-**简体中文** | [English](README_EN.md)
+---
 
-**Print it. Build it. Train it. Make it move. And share it.**  
-**打印它，组装它，训练它，让它动起来，再把它分享出去。**
+<h2 align="center">我们不是又造了一台开源人形机器人</h2>
 
-> 版本：v0.5  
-> 发布日期：2026-12-07  
-> 开源状态：全项目共 12 个仓库，截至发布日期已公开 8 个，其余 4 个计划于 2026 年内开放。仓库状态与许可证以 GitHub 组织公开列表及各仓库说明为准。
-
-![Roborigo 真实样机与研发条件](docs/assets/roborigo-real-photo.jpg)
-
-*Roborigo 真实样机与研发条件。*
-
-## 我们不是又造了一台开源人形机器人
-
-我们要开源的，是一台人形机器人的**诞生过程**，并让每一次复刻、改进与发现，都能被分享、被接续。
+<p align="center">我们要开源的，是一台人形机器人的<strong>诞生过程</strong>，<br>并让每一次复刻、改进与发现，都能被分享、被接续。</p>
 
 Roborigo 面向机器人开发者、学生和创客，是元点开发者生态中的「工程可复现与硬件共创」样板，也是一个由开发者共同扩展的开源硬件与研发知识库。
 
@@ -47,23 +55,27 @@ Roborigo 以 21 自由度（双腿 12、躯干 1、双臂 8）、模块化关节
 | 验证 | 自动化测试、golden 离线回归、板载检查、运行日志与实机记录 | 测试、回归、板载检查与实机记录分类归档 |
 | 分享 | 公开仓库、重建手册、标定台账、故障记录、演示脚本 | 复刻案例与社区回流机制持续完善 |
 
-![21 个关节的活动范围与限位标注（Blender 渲染）](docs/assets/roborigo-blender-joints.gif)
+<p align="center">
+  <img src="docs/assets/roborigo-blender-joints.gif" alt="21 个关节的活动范围与限位标注" width="720"><br>
+  <sub>Blender 渲染动画：逐个标注电机编号、限位与力矩档位，用于讲解结构</sub>
+</p>
 
-*Blender 渲染动画：逐个标注电机编号、限位与力矩档位，用于讲解结构。*
+<h3 align="center">真实画面与仿真画面</h3>
 
-### 真实画面与仿真画面
+<p align="center">
+  <img src="docs/assets/roborigo-supermimic-walk.gif" alt="Roborigo 步行仿真：策略输出与参考动作对照" width="800"><br>
+  <sub>步行仿真：灰色实体为策略输出，蓝色虚影为参考动作</sub>
+</p>
 
-![Roborigo 步行仿真：策略输出与参考动作对照](docs/assets/roborigo-supermimic-walk.gif)
+<p align="center">
+  <img src="docs/assets/roborigo-blender-walk.gif" alt="Roborigo 步行与速度跟踪可视化" width="720"><br>
+  <sub>Blender 渲染动画：左下角显示仿真内的指令与跟踪速度</sub>
+</p>
 
-*步行仿真：灰色实体为策略输出，蓝色虚影为参考动作。*
-
-![Roborigo 步行与速度跟踪可视化（Blender 渲染）](docs/assets/roborigo-blender-walk.gif)
-
-*Blender 渲染动画：左下角显示仿真内的指令与跟踪速度。*
-
-![DDC 2026 现场实机演示：Roborigo 与 RP0-vbot、启元 Q1 等机器人同框互动](docs/assets/roborigo-demo-interaction.gif)
-
-*DDC 2026 现场实机演示：Roborigo 与 RP0-vbot、启元 Q1 等机器人同框互动。*
+<p align="center">
+  <img src="docs/assets/roborigo-demo-interaction.gif" alt="DDC 2026 现场实机演示：Roborigo 与 RP0-vbot、启元 Q1 等机器人同框互动" width="360"><br>
+  <sub>DDC 2026 现场实机演示：Roborigo 与 RP0-vbot、启元 Q1 等机器人同框互动</sub>
+</p>
 
 ## 一套共同描述，连接模型、训练与实机
 
@@ -121,9 +133,10 @@ S600 已有现场实机运行记录：2026-12-06 晚，真人招手后经 S600 �
 
 站立保持已有实机验证记录，稳态反馈年龄约 10 ms。2026-12-05 至 2026-12-06 的现场记录表明，**速度跟踪行走已在实机跑通**：行走中倾角约 1–4°、电流 2.6–3.4 A（限流 8 A 以内）。期间一次右臂三颗电机反馈中断，定位为物理连接问题，接好后恢复，未再复现。
 
-![Roborigo 真机调试画面（长焦拍摄）](docs/assets/roborigo-walk-debug.gif)
-
-*Roborigo 真机调试片段。*
+<p align="center">
+  <img src="docs/assets/roborigo-walk-debug.gif" alt="Roborigo 真机调试画面" width="360"><br>
+  <sub>Roborigo 真机调试片段</sub>
+</p>
 
 除自家 flat ONNX 主链路外，现场还适配了 G3 走路策略（Python + NumPy 前向，`.npz` 权重）：针对观测定义、肘肩轴向与动作尺度差异，当前控制范围为 12 个腿部关节与腰，配合全 ID 扫描、只读观测与分档启动，完成起步与速度跟踪行走验证。
 
@@ -156,9 +169,10 @@ S600 已有现场实机运行记录：2026-12-06 晚，真人招手后经 S600 �
 
 ## 如何复现
 
-![从零件到整机（Blender 渲染）](docs/assets/roborigo-blender-build.gif)
-
-*Blender 渲染动画：从零件、模块到整机的组装过程示意。*
+<p align="center">
+  <img src="docs/assets/roborigo-blender-build.gif" alt="从零件到整机的组装过程示意" width="360"><br>
+  <sub>Blender 渲染动画：从零件、模块到整机的组装过程示意</sub>
+</p>
 
 ### 1. 获取代码
 
@@ -270,7 +284,7 @@ bash tools/stop_console.sh
 
 运行配置：游戏采用程序生成美术，以 Unity 编辑器 Play 模式运行；战斗同步当前接入 Roborigo 二代，三代转向同步正在开发。现场网络记录显示，2026-12-06 交换机曾两次整体断开，每次约 2 分钟，期间相机与真机联动暂停。
 
-## And share it：复现不是终点
+<h2 align="center">And share it：复现不是终点</h2>
 
 分享不只是发布照片和视频，还包括：
 
@@ -326,17 +340,18 @@ GitHub 可复现，DDC 可发现，元点可接续——这不是三个故事，
 | roborigo-appearance | 未公开，计划 2026 年内开放 | 外壳与 DIY 辅助工具 |
 | roborigo-navigation | 未公开，计划 2026 年内开放 | 导航与定位等扩展示例 |
 
-## 在线体验
+<h2 align="center">在线体验</h2>
 
-- 浏览器仿真：https://huggingface.co/spaces/ZerothRobot/ZerothRobot-simulator
+<p align="center"><strong><a href="https://huggingface.co/spaces/ZerothRobot/ZerothRobot-simulator">打开浏览器仿真 · Hugging Face</a></strong></p>
 
-## 许可证
+<h2 align="center">许可证</h2>
 
-主项目采用 [Apache License 2.0](LICENSE)。各子仓库、第三方组件、模型、数据和素材的许可证分别见对应说明。
+<p align="center">主项目采用 <a href="LICENSE"><strong>Apache License 2.0</strong></a>。<br>各子仓库、第三方组件、模型、数据和素材的许可证分别见对应说明。</p>
 
 ---
 
-**Print it. Build it. Train it. Make it move. And share it.**  
-**打印它，组装它，训练它，让它动起来，再把它分享出去。**
-
-一台机器人被做出来，只是完成；它被分享、被复刻、被改进，才开始生长。元点开发者生态想做的，就是让每一次创造，都成为下一次创造的起点。
+<div align="center">
+  <h3>Print it. Build it. Train it. Make it move. And share it.</h3>
+  <p><strong>打印它，组装它，训练它，让它动起来，再把它分享出去。</strong></p>
+  <p>一台机器人被做出来，只是完成；它被分享、被复刻、被改进，才开始生长。<br><strong>元点开发者生态想做的，就是让每一次创造，都成为下一次创造的起点。</strong></p>
+</div>
