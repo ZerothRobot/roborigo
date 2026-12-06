@@ -4,6 +4,9 @@
 
 **An open-source humanoid robot project for developers and makers.**
 
+**Open-sourcing the birth of a humanoid robot.**
+Print it. Build it. Train it. Make it move. And share it.
+
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Open Source](https://img.shields.io/badge/project-open--source-brightgreen.svg)](https://github.com/ZerothRobot/roborigo)<br>
@@ -23,23 +26,28 @@
 
 ## About
 
-Roborigo is a fully open-source, 3D-printed humanoid robot with **21 degrees of freedom** and modular actuators. It aims to make hands-on humanoid robotics research more accessible to developers and makers:
+Roborigo is a 3D-printed humanoid robot with modular actuators, released repository by repository.
+It has **21 degrees of freedom** (12 in the legs, 1 in the torso, 8 in the arms),
+**25 N·m × 6 (legs) + 10 N·m × 15 (arms, waist, ankles)** peak actuator torque,
+and weighs **under 10 kg — about 9.89 kg measured, light enough to carry with one hand**.
+It aims to make hands-on humanoid robotics research more accessible to developers and makers:
 
 - **Printable** — Structural components can be made with a standard FDM 3D printer.
-- **Replicable** — The complete bill of materials, assembly guide, and calibration procedure are open source.
+- **Replicable** — SolidWorks parts and assemblies are public; the complete BOM, assembly guide, and print parameters are still being prepared and will follow during the 2026 rollout.
 - **Trainable** — Reinforcement learning workflows support multiple simulation backends.
-- **Deployable** — Trained policies can be exported for use on the physical robot.
+- **Deployable** — Trained policies can be exported for use on the physical robot (deployment repository opens during 2026).
 - **Extensible** — Designed to work with widely used and emerging robotics frameworks.
 
 ---
 
 ## Demos
 
-![Roborigo PartyMimic frontal walking demo](docs/assets/roborigo-supermimic-walk.gif)
+![Roborigo frontal walking demo](docs/assets/roborigo-supermimic-walk.gif)
 
 Walking motion. The solid gray robot shows the policy output, and the blue translucent figure shows the reference motion.
+**All GIFs in this section are simulations, not on-robot footage.** On-robot validation records will be published together with the deployment repository.
 
-### PartyMimic dance demos
+### Dance demos
 
 <table>
   <tr>
@@ -62,21 +70,24 @@ Walking motion. The solid gray robot shows the policy output, and the blue trans
 
 Roborigo consists of several independent repositories. This repository ([roborigo](https://github.com/ZerothRobot/roborigo)) is the documentation and repository index. Implementation lives in the component repositories. **There is no unified command entry point here.** Run commands from the relevant component repository.
 
-| Repository | Responsibility | Dependencies / entry points |
-|---|---|---|
-| **[roborigo-description](https://github.com/ZerothRobot/roborigo-description)** | **Authoritative robot description**<br>URDF / MJCF / meshes / joint definitions / actuator parameters | — |
-| **[roborigo-retarget](https://github.com/ZerothRobot/roborigo-retarget)** | Human-to-robot motion retargeting pipeline | description |
-| **[roborigo-rl-mjlab](https://github.com/ZerothRobot/roborigo-rl-mjlab)** | RL training backend A (mjlab + MuJoCo Warp) | description, retarget |
-| **[roborigo-rl-isaaclab](https://github.com/ZerothRobot/roborigo-rl-isaaclab)** | RL training backend B (Isaac Lab) | description, retarget |
-| **[roborigo-deploy](https://github.com/ZerothRobot/roborigo-deploy)** | Policy deployment and on-robot inference | description |
-| **[roborigo-hardware](https://github.com/ZerothRobot/roborigo-hardware)** | Mechanical design / electronics / PCB / bill of materials | — |
-| **[roborigo-appearance](https://github.com/ZerothRobot/roborigo-appearance)** | Enclosures and DIY tools | hardware |
-| **[roborigo-navigation](https://github.com/ZerothRobot/roborigo-navigation)** | Navigation and localization examples | description |
-| **[roborigo-PartyMimic](https://github.com/ZerothRobot/roborigo-PartyMimic)** | PartyMimic motion-tracking training, evaluation, and Roborigo baseline | description, retarget |
-| **[roborigo-supermimic](https://github.com/ZerothRobot/roborigo-supermimic)** | SuperMimic reproduction and Roborigo transfer experiments | description, retarget |
-| **[roborigo-xmimic](https://github.com/ZerothRobot/roborigo-xmimic)** | XMimic whole-body motion-tracking research and reproduction | — |
-| **[roborigo-web](https://github.com/ZerothRobot/roborigo-web)** | Website, documentation, and browser simulation; [online simulator](https://huggingface.co/spaces/ZerothRobot/ZerothRobot-simulator) | description |
-| **[roborigo-pipeline](https://github.com/ZerothRobot/roborigo-pipeline)** | Development pipeline / packaging / distribution | all |
+| Repository | Status | Responsibility | Dependencies / entry points |
+|---|---|---|---|
+| **[roborigo-description](https://github.com/ZerothRobot/roborigo-description)** | `public` | **Authoritative robot description**<br>URDF / MJCF / meshes / joint definitions / actuator parameters | — |
+| **[roborigo-rl-mjlab](https://github.com/ZerothRobot/roborigo-rl-mjlab)** | `public` | RL training backend A (mjlab + MuJoCo Warp) | description, retarget |
+| **[roborigo-rl-isaaclab](https://github.com/ZerothRobot/roborigo-rl-isaaclab)** | `public` | RL training backend B (Isaac Lab) | description, retarget |
+| **[roborigo-hardware](https://github.com/ZerothRobot/roborigo-hardware)** | `public` | Mechanical design / SolidWorks parts and assemblies<br>(BOM, assembly guide, print parameters and PCB to follow) | — |
+| **[roborigo-supermimic](https://github.com/ZerothRobot/roborigo-supermimic)** | `public` | SuperMimic reproduction and Roborigo transfer experiments | description, retarget |
+| **[zerothrobot-simulator](https://github.com/ZerothRobot/zerothrobot-simulator)** | `public` | Browser-based robot simulator with MuJoCo WASM and ONNX Runtime Web | description |
+| **roborigo-deploy** | `opening in 2026` | Policy deployment and on-robot inference | description |
+| **roborigo-appearance** | `opening in 2026` | Enclosures and DIY tools | hardware |
+| **roborigo-navigation** | `opening in 2026` | Navigation and localization examples | description |
+| **roborigo-pipeline** | `opening in 2026` | Development pipeline / packaging / distribution | all |
+| **roborigo-retarget** | `opening in 2026` | Human-to-robot motion retargeting pipeline | description |
+
+**Release plan:** the project spans **12 repositories** (this one plus 11 component repositories).
+As of 2026-12, **7 are public** (this repository and the six `public` components above);
+the remaining five open **during 2026**, completing the full development chain.
+Repositories marked `opening in 2026` are not public yet — their directories and features must not be treated as available.
 
 ### Dependency map
 
@@ -99,24 +110,17 @@ Roborigo consists of several independent repositories. This repository ([roborig
 
 ## Quick start
 
-The component repositories are checked out as sibling directories (the current setup does not use Git submodules):
+The public component repositories can be checked out as sibling directories (the current setup does not use Git submodules):
 
 ```
 <workspace>/
 ├── roborigo/                  ← documentation / repository index
 ├── roborigo-description/
-├── roborigo-retarget/
 ├── roborigo-rl-mjlab/
 ├── roborigo-rl-isaaclab/
-├── roborigo-deploy/
 ├── roborigo-hardware/
-├── roborigo-appearance/
-├── roborigo-navigation/
-├── roborigo-PartyMimic/
 ├── roborigo-supermimic/
-├── roborigo-xmimic/
-├── roborigo-web/
-└── roborigo-pipeline/
+└── zerothrobot-simulator/
 ```
 
 Install dependencies and run commands inside the relevant repository. The following example trains and replays a velocity-tracking policy with backend A:
