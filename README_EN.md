@@ -21,8 +21,6 @@
 
 ---
 
-<h2 align="center">We Are Not Building Just Another Open-Source Humanoid Robot</h2>
-
 <p align="center">We are open-sourcing the <strong>process of bringing a humanoid robot to life</strong>,<br>so that every replication, improvement, and discovery can be shared and carried forward.</p>
 
 Roborigo is designed for robotics developers, students, and makers. It serves as a model for **engineering reproducibility and hardware co-creation** within the Yuandian developer ecosystem, and as an open-source hardware and R&D knowledge base expanded by its community.
@@ -40,7 +38,7 @@ Print → Assemble → Calibrate → Simulate → Train → Deploy → Validate 
 
 Live demonstrations provide evidence that this pipeline has closed the loop in the real world; **the R&D loop and knowledge sharing are at the heart of Roborigo.**
 
-## What the Current Version Includes
+## Current Version
 
 Roborigo is based on a humanoid robot with 21 degrees of freedom (12 in the legs, 1 in the torso, and 8 in the arms), modular actuators, and an FDM-printable structure. The complete robot weighs **under 10 kg, measured at approximately 9.89 kg, and can be carried with one hand**. Peak actuator torque is **25 N·m × 6 (legs) + 10 N·m × 15 (arms, waist, and ankles)**. Mechanical design, a unified robot description, motion generation, policy training, RDK X5 deployment, and runtime validation are organized within one project.
 
