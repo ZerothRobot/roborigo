@@ -13,8 +13,9 @@
 - 机器人资产文件名采用纯名称：`roborigo.urdf` / `roborigo.xml`，版本交给 git tag
 - 消费仓库中的 Roborigo 副本同样使用 `roborigo.urdf` / `roborigo.xml`；
   USD 使用 `roborigo_body_trainable_fullbody*`，不再保留旧机器人前缀
-- 任务 ID 统一前缀 `Roborigo-`：`Roborigo-Flat` / `Roborigo-Tracking`
-- 分支统一 `main`
+- 任务 ID 前缀：`roborigo-rl-mjlab` 使用 `RoboRigo-`（`RoboRigo-Flat`、`RoboRigo-Tracking`），
+  `roborigo-rl-isaaclab` 使用 `Roborigo-` 并以 `-v0` 结尾（`Roborigo-Tracking-v0`）
+- 分支统一 `main`；`roborigo-retarget` 的公开快照在 `DDC` 分支
 
 ### 仓库清单
 

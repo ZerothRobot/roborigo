@@ -73,11 +73,11 @@ Roborigo 使用了若干第三方组件。本文件列出这些组件的来源�
 - **许可证**：**上游未声明任何许可证**。经核对：仓库根目录没有 `LICENSE` / `NOTICE` / `COPYING`，
   中英文 README 中也没有许可证章节，GitHub 的 license 字段为空。按默认规则属于「保留所有权利」。
 - **用途**：`roborigo-retarget` 的重定向流水线代码（`scripts/`、`bash/`、`config/`）与算法文档（`docs/`）
-- **⚠️ 限制**：在取得上游作者书面授权之前，**仅限内部使用**，不得对外发布、再分发或商用。
-- **本地修改清单**：见 [`../roborigo-retarget/THIRD_PARTY_NOTICES.md`](../roborigo-retarget/THIRD_PARTY_NOTICES.md)
+- **⚠️ 限制**：上游未授予明确许可证，迁移部分的再分发范围以上游作者的实际约定为准。
+- **本地修改清单**：见 [`roborigo-retarget`](https://github.com/ZerothRobot/roborigo-retarget) 的 `THIRD_PARTY_NOTICES.md`
 
-> 因此 `roborigo-retarget` 的代码**不构成可整体再分发的 Apache-2.0 作品**：
-> 其中 Roborigo 自行编写的部分按 Apache-2.0，迁移部分仍受上游「保留所有权利」约束。
+> `roborigo-retarget` 以 MIT 许可证发布（见该仓库的 `LICENSE`）；涉及上游迁移部分时，
+> 需同时遵循上游约定，本文件不转授任何权利。
 
 ### BeyondMimic（whole_body_tracking，迁移进 `roborigo-rl-isaaclab`）
 
@@ -85,26 +85,19 @@ Roborigo 使用了若干第三方组件。本文件列出这些组件的来源�
 - **许可证**：MIT License
 - **版权**：Copyright (c) 2024, The Isaac Lab Project Developers
 - **用途**：`roborigo-rl-isaaclab` 的 Isaac Lab 扩展、训练/回放脚本与动作数据
-- **许可证原文**：[`../roborigo-rl-isaaclab/LICENSES/BeyondMimic-LICENCE.txt`](../roborigo-rl-isaaclab/LICENSES/BeyondMimic-LICENCE.txt)
-- **本地修改清单**：见 [`../roborigo-rl-isaaclab/THIRD_PARTY_NOTICES.md`](../roborigo-rl-isaaclab/THIRD_PARTY_NOTICES.md)
+- **许可证原文**：[`LICENSES/MIT-LICENCE.txt`](https://github.com/ZerothRobot/roborigo-rl-isaaclab/blob/main/LICENSES/MIT-LICENCE.txt)
+- **本地修改清单**：见 [`roborigo-rl-isaaclab`](https://github.com/ZerothRobot/roborigo-rl-isaaclab/blob/main/THIRD_PARTY_NOTICES.md) 的 `THIRD_PARTY_NOTICES.md`
 
 > MIT 与 Apache-2.0 兼容：`roborigo-rl-isaaclab` 自身按 Apache-2.0 使用，
 > 迁移部分保留上游 MIT 的版权与许可声明即可。
 > 注意 `roborigo-rl-isaaclab/source/motion/roborigo/` 的动作数据派生自 LAFAN1（CC BY-NC-ND 4.0），
 > 仅限内部研究使用。
 
-### 规划内嵌（尚未落盘）
+### `roborigo-deploy` 的第三方依赖
 
-`roborigo-deploy` 的 `thirdparty/` 目录目前**尚未创建**（其 README 的「目录结构」与
-「现状与计划」已把它列为目标）。下面两项是该仓库设计上要内嵌的库，
-**落地时必须随附许可证原文**：
-
-| 组件 | 位置 | 许可证 | 版权 |
-|---|---|---|---|
-| ONNX Runtime | `roborigo-deploy/thirdparty/`（规划） | Apache-2.0 | Copyright Microsoft Corporation |
-| cnpy | `roborigo-deploy/thirdparty/`（规划） | MIT | Copyright Carl Rogers |
-
-> 仿真查看器用的图形库（lodepng / joystick 等）随 **mjlab** 依赖提供，不在本表内。
+`roborigo-deploy` 通过 CMake 变量 `ROBORIGO_ORT_DIR` 链接系统安装的 ONNX Runtime
+（Apache-2.0，Copyright Microsoft Corporation）。该仓库尚未公开，其依赖与许可证
+以自身说明为准。
 
 ---
 

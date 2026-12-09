@@ -101,11 +101,17 @@
 |---|---|
 | `roborigo-description` | 权威来源本身 |
 | `roborigo-retarget` | 本地副本 `asset/robot/roborigo/` |
-| `roborigo-rl-mjlab` | 本地副本 `src/roborigo_rl_mjlab/assets/robots/roborigo/` + `roborigo_constants.py` |
+| `roborigo-rl-mjlab` | 路径依赖 `roborigo-description`（`[tool.uv.sources]`，editable），另有本地资产 `src/roborigo_rl_mjlab/assets/robots/roborigo/` 与 `roborigo_constants.py` |
 | `roborigo-rl-isaaclab` | 本地副本 `source/roborigo/roborigo/assets/roborigo/` |
 
-各仓库如何引用机器人描述由自己决定——截至当前，没有任何仓库把
-`roborigo-description` 写进自己的依赖声明。
+各仓库如何引用机器人描述由自己决定：`roborigo-rl-mjlab` 以路径依赖引入，
+其余仓库目前持有本地副本。
+
+核心链路仓库为 `roborigo-description`、`roborigo-hardware`、`roborigo-retarget`、
+`roborigo-rl-mjlab`、`roborigo-rl-isaaclab` 与 `roborigo-deploy`；
+`roborigo-appearance`、`roborigo-navigation`、`roborigo-pipeline`、`roborigo-supermimic`、
+`roborigo-PartyMimic`、`roborigo-xmimic`、`roborigo-game` 与 `zerothrobot-simulator`
+为扩展仓库，遵循同样的平级目录约定，不属于核心链路。
 
 **submodule 推迟到开源阶段**——它解决的是"社区用户一次 clone 拿到全部资源"
 的便利性问题。
@@ -136,11 +142,11 @@ ln -sfn "$(python -c 'import roborigo_description as d; print(d.asset_root())')"
 |---|---|
 | 机器人描述 | URDF（源）+ MJCF（MuJoCo）；USD 由 Isaac Lab 消费方从 URDF 转换 |
 | 物理仿真 | MuJoCo / MuJoCo-Warp；Isaac Sim / Isaac Lab |
-| RL 算法 | PPO（RSL-RL） |
+| RL 算法 | PPO（`rsl-rl-lib` 5.4.2；AMP 任务使用内嵌的 `rsl_rl_amp`） |
 | 动作重定向 | 逆运动学（mink + MuJoCo） |
-| 部署运行时 | ONNX Runtime（`roborigo-deploy` 的设计目标，代码尚未落盘） |
-| 包管理 | conda / pip（`uv pip` 亦可） |
-| 语言 | Python 3.10+；部署侧计划 C++17 |
+| 部署运行时 | ONNX Runtime 1.22.0 + C++17（`roborigo-deploy`，尚未公开） |
+| 包管理 | uv / conda / pip |
+| 语言 | Python 3.10+；部署侧 C++17 |
 
 ---
 
@@ -151,7 +157,7 @@ Roborigo **优先依赖**框架，而不是把框架代码复制进仓库：一�
 
 | 框架 | 关系 |
 |---|---|
-| mjlab | 依赖（PyPI，钉版 `mjlab==1.2.0`） |
+| mjlab | 依赖（PyPI，钉版 `mjlab==1.6.0`） |
 | Isaac Lab | 依赖（外部安装） |
 | MuJoCo / MuJoCo-Warp | 依赖 |
 | RSL-RL | 依赖。例外：`roborigo-rl-mjlab/src/rsl_rl_amp/` 是 rsl_rl 2.3.1 的**内嵌副本**（AMP 需要隔离改动），升级时需手工合并 |
